@@ -4,12 +4,65 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  // --- Loader ---
+  // --- Intro Animation ---
+  const introOverlay = document.getElementById('introOverlay');
+  const introParticles = document.getElementById('introParticles');
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function createIntroParticles() {
+    if (!introParticles || prefersReducedMotion) return;
+    for (let i = 0; i < 15; i++) {
+      const p = document.createElement('div');
+      p.className = 'intro-particle';
+      p.style.left = Math.random() * 100 + '%';
+      p.style.top = Math.random() * 100 + '%';
+      p.style.animationDelay = Math.random() * 2 + 's';
+      p.style.animationDuration = (1.5 + Math.random()) + 's';
+      introParticles.appendChild(p);
+    }
+  }
+
+  function hideIntro() {
+    if (!introOverlay) return;
+    introOverlay.classList.add('hidden');
+    introOverlay.style.pointerEvents = 'none';
+    setTimeout(() => {
+      introOverlay.style.display = 'none';
+      document.body.classList.remove('intro-active');
+      document.body.style.overflow = '';
+    }, 600);
+  }
+
+  function playIntro() {
+    if (!introOverlay) return;
+
+    // If session says already played, hide immediately
+    if (sessionStorage.getItem('introPlayed')) {
+      introOverlay.style.display = 'none';
+      document.body.classList.remove('intro-active');
+      document.body.style.overflow = '';
+      return;
+    }
+
+    // Show intro
+    document.body.classList.add('intro-active');
+    document.body.style.overflow = 'hidden';
+    createIntroParticles();
+
+    // After 3 seconds, fade out
+    setTimeout(() => {
+      sessionStorage.setItem('introPlayed', '1');
+      hideIntro();
+    }, 3000);
+  }
+
+  playIntro();
+
+  // --- Loader (hidden behind intro) ---
   const loader = document.getElementById('loader');
-  setTimeout(() => {
-    loader.classList.add('hidden');
-    document.body.style.overflow = '';
-  }, 1800);
+  if (loader) {
+    loader.style.display = 'none';
+  }
 
   // --- Cursor Glow ---
   const cursorGlow = document.getElementById('cursorGlow');
@@ -274,7 +327,105 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // --- Trust Statistics Animated Counters ---
+  const trustCards = document.querySelectorAll('.trust-number[data-target]');
 
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.target);
+    const suffix = el.dataset.suffix || '';
+    const isSpecial = el.dataset.special === 'true';
+
+    if (isSpecial) {
+      el.textContent = '∞';
+      return;
+    }
+
+    if (prefersReducedMotion) {
+      el.textContent = target + suffix;
+      return;
+    }
+
+    let current = 0;
+    const duration = 1200;
+    const step = target / (duration / 16);
+
+    function update() {
+      current += step;
+      if (current >= target) {
+        el.textContent = target + suffix;
+        return;
+      }
+      el.textContent = Math.floor(current) + suffix;
+      requestAnimationFrame(update);
+    }
+    update();
+  }
+
+  const trustObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const numbers = entry.target.querySelectorAll('.trust-number[data-target]');
+        numbers.forEach((n, i) => {
+          setTimeout(() => animateCounter(n), i * 150);
+        });
+        trustObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+
+  const trustSection = document.getElementById('trustStats');
+  if (trustSection) trustObserver.observe(trustSection);
+
+  // --- Business Types Card Interactions ---
+  document.querySelectorAll('.business-card').forEach(card => {
+    card.addEventListener('click', () => {
+      const demo = card.dataset.demo;
+      if (demo && demo !== 'none' && demoUrls[demo]) {
+        // Open demo modal
+        const demoModal = document.getElementById('demoModal');
+        const modalIframe = document.getElementById('modalIframe');
+        const modalUrl = document.getElementById('modalUrl');
+        if (demoModal && modalIframe) {
+          modalIframe.src = demoUrls[demo];
+          const demoNames = {
+            restaurant: 'luna-restaurant.com',
+            portfolio: 'alex-portfolio.dev',
+            business: 'nova-digital.io',
+            beauty: 'velora-beauty.com'
+          };
+          if (modalUrl) modalUrl.textContent = demoNames[demo] || demo;
+          demoModal.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        }
+      } else {
+        // Scroll to WhatsApp/contact
+        const whatsappDirect = document.getElementById('whatsappDirect');
+        if (whatsappDirect) {
+          whatsappDirect.click();
+        }
+      }
+    });
+  });
+
+  // --- Popular Sites Links ---
+  document.querySelectorAll('.popular-card').forEach(card => {
+    card.addEventListener('click', (e) => {
+      if (e.target.closest('.popular-btn') || e.target.closest('.popular-demo-link')) {
+        // Let the link work normally
+        return;
+      }
+    });
+  });
+
+  // --- Hero Fade In Animation ---
+  const style = document.createElement('style');
+  style.textContent = `
+    @keyframes heroFadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  `;
+  document.head.appendChild(style);
 });
 
 // =============================================

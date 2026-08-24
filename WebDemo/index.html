@@ -14,6 +14,23 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Intro Animation Overlay -->
+  <div class="intro-overlay" id="introOverlay">
+    <div class="intro-bg">
+      <div class="intro-glow" id="introGlow"></div>
+      <div class="intro-particles" id="introParticles"></div>
+      <div class="intro-grid"></div>
+      <div class="intro-wave" id="introWave"></div>
+    </div>
+    <div class="intro-content">
+      <div class="intro-logo-wrap">
+        <img src="assets/logo.jpg" alt="newmediatrx" class="intro-logo-img">
+        <span class="intro-logo-text">newmediatrx</span>
+      </div>
+      <div class="intro-ring" id="introRing"></div>
+    </div>
+  </div>
+
   <!-- Cursor Glow -->
   <div class="cursor-glow" id="cursorGlow"></div>
 
@@ -156,6 +173,37 @@
     </div>
   </section>
 
+  <!-- Trust Statistics -->
+  <section class="trust-stats" id="trustStats">
+    <div class="container">
+      <div class="trust-header reveal">
+        <h2 class="trust-title">Dijital vitrinin için <span class="gradient-text">doğru altyapı.</span></h2>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-card glass-card reveal" data-delay="0">
+          <div class="trust-icon">⚡</div>
+          <div class="trust-number" data-target="100" data-suffix="%">0%</div>
+          <div class="trust-label">Responsive Tasarım</div>
+        </div>
+        <div class="trust-card glass-card reveal" data-delay="1">
+          <div class="trust-icon">📐</div>
+          <div class="trust-number" data-target="6" data-suffix="+">0+</div>
+          <div class="trust-label">Site Türü</div>
+        </div>
+        <div class="trust-card glass-card reveal" data-delay="2">
+          <div class="trust-icon">🎨</div>
+          <div class="trust-number" data-target="4" data-suffix="+">0+</div>
+          <div class="trust-label">Canlı Demo</div>
+        </div>
+        <div class="trust-card glass-card reveal" data-delay="3">
+          <div class="trust-icon">✦</div>
+          <div class="trust-number" data-target="0" data-suffix="∞" data-special="true">∞</div>
+          <div class="trust-label">Özel Tasarım</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Services Section -->
   <section class="services" id="services">
     <div class="container">
@@ -212,6 +260,67 @@
           <span class="service-num">06</span>
           <h3 class="service-title">Özel Proje</h3>
           <p class="service-desc">Aklındaki farklı web sitesi fikrini birlikte tasarlayıp geliştirme.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Her İşletme İçin Farklı -->
+  <section class="business-types" id="businessTypes">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">İşletme Türleri</span>
+        <h2 class="section-title">Her işletmenin ihtiyacı <span class="gradient-text">farklı.</span></h2>
+        <p class="section-desc">Hazır bir şablonu herkese uygulamak yerine, işletmenin amacına uygun bir web deneyimi oluşturuyorum.</p>
+      </div>
+      <div class="business-grid">
+        <div class="business-card glass-card reveal" data-demo="restaurant" data-delay="0">
+          <div class="business-icon">🍽️</div>
+          <h3 class="business-name">Restoran & Cafe</h3>
+          <p class="business-desc">Menü, galeri, iletişim, konum ve rezervasyon odaklı web siteleri.</p>
+          <span class="business-link">Örneği Gör →</span>
+        </div>
+        <div class="business-card glass-card reveal" data-demo="beauty" data-delay="1">
+          <div class="business-icon">💇</div>
+          <h3 class="business-name">Güzellik & Bakım</h3>
+          <p class="business-desc">Hizmetler, fiyatlar, galeri, randevu ve iletişim alanları.</p>
+          <span class="business-link">Örneği Gör →</span>
+        </div>
+        <div class="business-card glass-card reveal" data-demo="business" data-delay="2">
+          <div class="business-icon">🏢</div>
+          <h3 class="business-name">Kurumsal</h3>
+          <p class="business-desc">Şirketler, ajanslar ve markalar için profesyonel web siteleri.</p>
+          <span class="business-link">Örneği Gör →</span>
+        </div>
+        <div class="business-card glass-card reveal" data-demo="none" data-delay="3">
+          <div class="business-icon">🏠</div>
+          <h3 class="business-name">Emlak</h3>
+          <p class="business-desc">İlanlar, projeler, iletişim ve güven odaklı modern tasarımlar.</p>
+          <span class="business-link">Proje Başlat →</span>
+        </div>
+        <div class="business-card glass-card reveal" data-demo="portfolio" data-delay="4">
+          <div class="business-icon">👤</div>
+          <h3 class="business-name">Kişisel</h3>
+          <p class="business-desc">Freelancer, içerik üreticisi, uzman ve kişisel marka siteleri.</p>
+          <span class="business-link">Örneği Gör →</span>
+        </div>
+        <div class="business-card glass-card reveal" data-demo="portfolio" data-delay="5">
+          <div class="business-icon">🎨</div>
+          <h3 class="business-name">Portföy</h3>
+          <p class="business-desc">Tasarımcı, yazılımcı, fotoğrafçı ve yaratıcı profesyoneller için.</p>
+          <span class="business-link">Örneği Gör →</span>
+        </div>
+        <div class="business-card glass-card reveal" data-demo="none" data-delay="6">
+          <div class="business-icon">🛍️</div>
+          <h3 class="business-name">Mağaza & Ürün</h3>
+          <p class="business-desc">Ürünleri ve hizmetleri modern şekilde sergileyen web siteleri.</p>
+          <span class="business-link">Proje Başlat →</span>
+        </div>
+        <div class="business-card glass-card reveal" data-demo="none" data-delay="7">
+          <div class="business-icon">✦</div>
+          <h3 class="business-name">Özel Proje</h3>
+          <p class="business-desc">Standart kategorilere uymayan özel web sitesi fikirleri.</p>
+          <span class="business-link">Fikrini Anlat →</span>
         </div>
       </div>
     </div>
@@ -376,6 +485,43 @@
       </div>
     </div>
   </div>
+
+  <!-- En Çok Tercih Edilen -->
+  <section class="popular-sites" id="popularSites">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Popüler</span>
+        <h2 class="section-title">En çok tercih edilen <span class="gradient-text">web sitesi türleri</span></h2>
+        <p class="section-desc">İhtiyacına en yakın tasarım türünü seç ve örnek projeleri incele.</p>
+      </div>
+      <div class="popular-grid">
+        <div class="popular-card glass-card reveal popular-first" data-delay="0">
+          <div class="popular-badge">🥇</div>
+          <h3 class="popular-name">İşletme Sitesi</h3>
+          <p class="popular-tags">Cafe • Restoran • Güzellik • Emlak • Hizmet</p>
+          <p class="popular-desc">İşletmenin hizmetlerini, konumunu ve iletişim bilgilerini profesyonel şekilde göstermek için.</p>
+          <a href="#demos" class="btn btn-primary btn-sm popular-btn">Örneği Gör →</a>
+          <a href="#demos" class="popular-demo-link">Demo →</a>
+        </div>
+        <div class="popular-card glass-card reveal" data-delay="1">
+          <div class="popular-badge">🥈</div>
+          <h3 class="popular-name">Kişisel Web Sitesi</h3>
+          <p class="popular-tags">Freelancer • Uzman • İçerik Üreticisi • Portföy</p>
+          <p class="popular-desc">Kişisel markanı ve çalışmalarını tek bir profesyonel vitrinde toplamak için.</p>
+          <a href="#demos" class="btn btn-outline btn-sm popular-btn">Örneği Gör →</a>
+          <a href="#demos" class="popular-demo-link">Demo →</a>
+        </div>
+        <div class="popular-card glass-card reveal" data-delay="2">
+          <div class="popular-badge">🥉</div>
+          <h3 class="popular-name">Kurumsal Web Sitesi</h3>
+          <p class="popular-tags">Şirket • Ajans • Marka • Startup</p>
+          <p class="popular-desc">Markanın güvenilirliğini ve sunduğu hizmetleri profesyonel şekilde göstermek için.</p>
+          <a href="#demos" class="btn btn-outline btn-sm popular-btn">Örneği Gör →</a>
+          <a href="#demos" class="popular-demo-link">Demo →</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- Why Me Section -->
   <section class="why-me" id="why-me">
