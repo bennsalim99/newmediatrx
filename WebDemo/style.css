@@ -2425,6 +2425,28 @@ input, select, textarea { font-family: inherit; font-size: inherit; }
   .demos-grid { grid-template-columns: 1fr; }
 
   .whatsapp-section { grid-template-columns: 1fr; }
+
+  /* Trust stats tablet */
+  .trust-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+
+  /* Business types tablet */
+  .business-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+
+  /* Popular sites tablet */
+  .popular-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .popular-first { grid-column: span 2; }
+
+  /* Calculator tablet */
+  .calc-wrapper { grid-template-columns: 1fr 320px; gap: 24px; }
+
+  /* Platform links tablet */
+  .platform-links { grid-template-columns: 1fr 1fr; }
+
+  /* Timeline tablet */
+  .timeline-item { gap: 20px; }
+
+  /* Free description tablet */
+  .free-desc-row { gap: 12px; }
 }
 
 /* Mobil */
@@ -2751,6 +2773,58 @@ input, select, textarea { font-family: inherit; font-size: inherit; }
   }
 
   .whatsapp-float svg { width: 24px; height: 24px; }
+
+  /* Trust stats mobilde */
+  .trust-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .trust-card { padding: 20px 12px; }
+  .trust-number { font-size: 28px; }
+  .trust-icon { font-size: 24px; }
+  .trust-label { font-size: 11px; }
+  .trust-header { margin-bottom: 24px; }
+
+  /* Business types mobilde */
+  .business-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .business-card { padding: 20px 12px; }
+  .business-icon { font-size: 28px; }
+  .business-name { font-size: 14px; }
+  .business-desc { font-size: 11px; margin-bottom: 8px; }
+  .business-link { font-size: 11px; }
+
+  /* Popular sites mobilde */
+  .popular-grid { grid-template-columns: 1fr; gap: 16px; }
+  .popular-card { padding: 24px 20px; }
+  .popular-badge { font-size: 32px; }
+  .popular-name { font-size: 18px; }
+  .popular-tags { font-size: 12px; }
+  .popular-desc { font-size: 13px; }
+
+  /* Platform links mobilde */
+  .platform-links { grid-template-columns: 1fr; gap: 12px; }
+  .platform-card { padding: 16px; gap: 12px; }
+  .platform-name { font-size: 14px; }
+  .platform-url { font-size: 12px; }
+  .response-note { padding: 16px; font-size: 13px; line-height: 1.5; }
+  .response-note-detail { font-size: 12px; }
+
+  /* Calculator free desc mobilde */
+  .calc-free-desc { padding: 16px; }
+  .free-desc-title { font-size: 14px; }
+  .free-desc-row { flex-direction: column; gap: 10px; }
+  .free-desc-input { padding: 12px; font-size: 14px; }
+  .free-desc-input::placeholder { font-size: 13px; }
+
+  /* Services grid mobilde - kartlar yatay */
+  .service-card { gap: 12px; }
+
+  /* About visual mobilde */
+  .about-visual { margin-top: 20px; }
+  .about-globe { width: 200px; height: 200px; }
+  .globe-center { width: 60px; height: 60px; font-size: 24px; }
+
+  /* Intro mobilde */
+  .intro-logo-text { font-size: 24px; letter-spacing: 3px; }
+  .intro-logo-img { width: 60px; height: 60px; }
+  .intro-glow { width: 300px; height: 300px; }
 }
 
 /* Küçük Mobil */
@@ -2811,40 +2885,31 @@ input, select, textarea { font-family: inherit; font-size: inherit; }
   .result-card { padding: 24px 16px; }
   .result-price-range { font-size: 32px; }
   .result-title { font-size: 20px; }
-}
-
   /* Intro mobilde */
   .intro-logo-text { font-size: 24px; letter-spacing: 3px; }
   .intro-logo-img { width: 60px; height: 60px; }
   .intro-glow { width: 300px; height: 300px; }
+}
 
-  /* Trust stats mobilde */
-  .trust-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
-  .trust-card { padding: 20px 12px; }
-  .trust-number { font-size: 28px; }
-  .trust-icon { font-size: 24px; }
-  .trust-label { font-size: 11px; }
-
-  /* Business types mobilde */
-  .business-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
-  .business-card { padding: 20px 12px; }
-  .business-icon { font-size: 28px; }
-  .business-name { font-size: 14px; }
-  .business-desc { font-size: 11px; margin-bottom: 8px; }
-  .business-link { font-size: 11px; }
-
-  /* Popular sites mobilde */
-  .popular-grid { grid-template-columns: 1fr; gap: 16px; }
-  .popular-card { padding: 28px 20px; }
-  .popular-badge { font-size: 32px; }
-  .popular-name { font-size: 18px; }
-
-  /* Ultra küçük */
+/* Ultra küçük */
 @media (max-width: 360px) {
   .hero-title { font-size: 20px; }
   .section-title { font-size: 18px; }
   .project-types { grid-template-columns: 1fr; }
   .page-options { grid-template-columns: 1fr; }
+
+  .hero-badge { font-size: 11px; padding: 5px 10px; }
+  .hero-desc { font-size: 12px; }
+  .hero-buttons .btn { padding: 14px 20px; font-size: 14px; }
+  .nav-logo .logo-text { font-size: 14px; letter-spacing: 2px; }
+  .logo-sub { display: none; }
+  .services-grid { grid-template-columns: 1fr; }
+  .service-card { padding: 16px; }
+  .business-grid { grid-template-columns: 1fr; }
+  .business-card { padding: 16px; }
+  .calc-option { padding: 10px 8px; }
+  .calc-check { padding: 10px; font-size: 12px; }
+  .feature-price { font-size: 10px; }
 }
 
 /* =============================================
