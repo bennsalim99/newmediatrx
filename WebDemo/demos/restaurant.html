@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUNA RESTAURANT | Modern Lüks Dining</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap');
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --gold: #c9a96e;
+    --gold-light: #d4b97a;
+    --gold-dark: #b8944f;
+    --bg-dark: #0a0a0a;
+    --bg-section: #111111;
+    --bg-card: #1a1a1a;
+    --bg-card-hover: #222222;
+    --text-primary: #f0ece4;
+    --text-secondary: #a8a29e;
+    --text-muted: #78716c;
+    --border: rgba(201,169,110,0.15);
+    --border-gold: rgba(201,169,110,0.3);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Lato', sans-serif;
+    background: var(--bg-dark);
+    color: var(--text-primary);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  ::selection { background: var(--gold); color: var(--bg-dark); }
+
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  section { padding: 100px 0; }
+
+  .section-label {
+    font-family: 'Lato', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 600;
+    margin-bottom: 20px;
+    line-height: 1.2;
+  }
+
+  .section-subtitle {
+    color: var(--text-secondary);
+    max-width: 560px;
+    font-size: 1.05rem;
+    line-height: 1.7;
+  }
+
+  .gold-line {
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+    margin: 20px 0;
+  }
+
+  a { text-decoration: none; color: inherit; }
+
+  /* ========== NAVBAR ========== */
+  .navbar {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    padding: 20px 0;
+    transition: all 0.4s ease;
+  }
+
+  .navbar.scrolled {
+    background: rgba(10,10,10,0.95);
+    backdrop-filter: blur(20px);
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .navbar .container { display: flex; align-items: center; justify-content: space-between; }
+
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: var(--gold);
+  }
+
+  .nav-logo span { color: var(--text-primary); font-weight: 300; }
+
+  .nav-links { display: flex; gap: 32px; align-items: center; }
+
+  .nav-links a {
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    transition: color 0.3s;
+    position: relative;
+  }
+
+  .nav-links a::after {
+    content: ''; position: absolute; bottom: -4px; left: 0;
+    width: 0; height: 1px; background: var(--gold);
+    transition: width 0.3s;
+  }
+
+  .nav-links a:hover { color: var(--gold); }
+  .nav-links a:hover::after { width: 100%; }
+
+  .nav-reserve {
+    padding: 10px 28px !important;
+    border: 1px solid var(--gold) !important;
+    color: var(--gold) !important;
+    font-size: 0.8rem !important;
+    letter-spacing: 2px !important;
+    transition: all 0.3s !important;
+  }
+
+  .nav-reserve:hover {
+    background: var(--gold) !important;
+    color: var(--bg-dark) !important;
+  }
+
+  .hamburger {
+    display: none; flex-direction: column; gap: 5px; cursor: pointer;
+    background: none; border: none; padding: 4px;
+  }
+
+  .hamburger span {
+    width: 24px; height: 1.5px; background: var(--text-primary);
+    transition: all 0.3s;
+  }
+
+  /* ========== HERO ========== */
+  .hero {
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+    background:
+      linear-gradient(135deg, rgba(10,10,10,0.92) 0%, rgba(10,10,10,0.7) 50%, rgba(10,10,10,0.92) 100%),
+      url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%230a0a0a"/><circle cx="200" cy="300" r="400" fill="%23141414" opacity="0.5"/><circle cx="900" cy="500" r="350" fill="%23161616" opacity="0.4"/><circle cx="600" cy="100" r="250" fill="%23121212" opacity="0.3"/></svg>') center/cover;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 50% 30%, rgba(201,169,110,0.06) 0%, transparent 70%);
+  }
+
+  .hero-content { position: relative; z-index: 2; padding: 0 24px; }
+
+  .hero-badge {
+    display: inline-block;
+    font-size: 0.7rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1px solid var(--border-gold);
+    padding: 8px 24px;
+    margin-bottom: 32px;
+    animation: fadeUp 1s ease 0.2s both;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 7vw, 6rem);
+    font-weight: 700;
+    line-height: 1.05;
+    margin-bottom: 8px;
+    animation: fadeUp 1s ease 0.4s both;
+  }
+
+  .hero h1 .thin {
+    font-weight: 400;
+    font-style: italic;
+    color: var(--gold);
+  }
+
+  .hero-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.6rem);
+    color: var(--text-secondary);
+    font-style: italic;
+    margin-bottom: 40px;
+    animation: fadeUp 1s ease 0.6s both;
+  }
+
+  .hero-ctas { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; animation: fadeUp 1s ease 0.8s both; }
+
+  .btn-primary {
+    padding: 16px 48px;
+    background: var(--gold);
+    color: var(--bg-dark);
+    font-family: 'Lato', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border: none; cursor: pointer;
+    transition: all 0.3s;
+  }
+
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 30px rgba(201,169,110,0.25); }
+
+  .btn-outline {
+    padding: 16px 48px;
+    background: transparent;
+    color: var(--text-primary);
+    font-family: 'Lato', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border: 1px solid rgba(255,255,255,0.2);
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+  .hero-scroll {
+    position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%);
+    animation: bounce 2s infinite;
+  }
+
+  .hero-scroll svg { width: 24px; height: 24px; stroke: var(--text-muted); }
+
+  .hero-decor {
+    position: absolute; width: 300px; height: 300px;
+    border: 1px solid var(--border);
+    border-radius: 50%; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0.3;
+  }
+
+  .hero-decor:nth-child(2) { width: 500px; height: 500px; opacity: 0.15; }
+  .hero-decor:nth-child(3) { width: 700px; height: 700px; opacity: 0.08; }
+
+  /* ========== POPULAR MENU ========== */
+  .popular { background: var(--bg-section); }
+
+  .popular-header { text-align: center; margin-bottom: 60px; }
+
+  .popular-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 24px;
+  }
+
+  .popular-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    padding: 32px;
+    display: flex; gap: 20px; align-items: flex-start;
+    transition: all 0.4s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .popular-card::before {
+    content: ''; position: absolute; top: 0; left: 0;
+    width: 3px; height: 0; background: var(--gold);
+    transition: height 0.4s;
+  }
+
+  .popular-card:hover { border-color: var(--border-gold); transform: translateY(-4px); }
+  .popular-card:hover::before { height: 100%; }
+
+  .popular-emoji {
+    font-size: 2.8rem;
+    line-height: 1;
+    flex-shrink: 0;
+    width: 70px; height: 70px;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(201,169,110,0.08);
+    border-radius: 50%;
+  }
+
+  .popular-info { flex: 1; }
+
+  .popular-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    margin-bottom: 4px;
+  }
+
+  .popular-info .desc {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+    line-height: 1.5;
+  }
+
+  .popular-price {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: var(--gold);
+    font-weight: 600;
+  }
+
+  .popular-tag {
+    position: absolute; top: 16px; right: 16px;
+    font-size: 0.65rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1px solid var(--border-gold);
+    padding: 3px 10px;
+  }
+
+  /* ========== MENU CATEGORIES ========== */
+  .menu-categories { background: var(--bg-dark); }
+
+  .menu-header { text-align: center; margin-bottom: 50px; }
+
+  .menu-tabs {
+    display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 50px;
+  }
+
+  .menu-tab {
+    padding: 10px 28px;
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-family: 'Lato', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+
+  .menu-tab:hover, .menu-tab.active {
+    background: var(--gold);
+    color: var(--bg-dark);
+    border-color: var(--gold);
+  }
+
+  .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+
+  .menu-item {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    padding: 20px 24px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    transition: all 0.3s;
+  }
+
+  .menu-item:hover { border-color: var(--border-gold); }
+
+  .menu-item-info h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    margin-bottom: 4px;
+  }
+
+  .menu-item-info p {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  .menu-item-price {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem;
+    color: var(--gold);
+    white-space: nowrap;
+    margin-left: 16px;
+  }
+
+  .menu-item-dots {
+    flex: 1;
+    border-bottom: 1px dotted var(--text-muted);
+    margin: 8px 12px;
+    opacity: 0.3;
+    min-width: 30px;
+  }
+
+  /* ========== ABOUT ========== */
+  .about { background: var(--bg-section); overflow: hidden; }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .about-image {
+    position: relative;
+    height: 500px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+
+  .about-image-inner {
+    font-size: 8rem;
+    opacity: 0.6;
+  }
+
+  .about-image-accent {
+    position: absolute; bottom: -20px; right: -20px;
+    width: 200px; height: 200px;
+    border: 2px solid var(--gold);
+    opacity: 0.2;
+  }
+
+  .about-text .section-title { margin-bottom: 24px; }
+
+  .about-text p {
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+    line-height: 1.8;
+  }
+
+  .about-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+    padding-top: 40px;
+    border-top: 1px solid var(--border);
+  }
+
+  .about-stat h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: var(--gold);
+  }
+
+  .about-stat p {
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 0;
+  }
+
+  /* ========== GALLERY ========== */
+  .gallery { background: var(--bg-dark); }
+
+  .gallery-header { text-align: center; margin-bottom: 50px; }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 250px);
+    gap: 12px;
+  }
+
+  .gallery-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 3rem;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.4s;
+  }
+
+  .gallery-item::after {
+    content: ''; position: absolute; inset: 0;
+    background: rgba(201,169,110,0.08);
+    opacity: 0; transition: opacity 0.4s;
+  }
+
+  .gallery-item:hover::after { opacity: 1; }
+  .gallery-item:hover { border-color: var(--gold); transform: scale(1.02); }
+
+  .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 2; font-size: 5rem; }
+  .gallery-item:nth-child(4) { grid-column: span 2; }
+
+  .gallery-label {
+    position: absolute; bottom: 16px; left: 16px;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    opacity: 0; transition: opacity 0.3s;
+  }
+
+  .gallery-item:hover .gallery-label { opacity: 1; }
+
+  /* ========== REVIEWS ========== */
+  .reviews { background: var(--bg-section); }
+
+  .reviews-header { text-align: center; margin-bottom: 60px; }
+
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 24px;
+  }
+
+  .review-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    padding: 36px;
+    position: relative;
+  }
+
+  .review-stars { color: var(--gold); font-size: 0.9rem; letter-spacing: 2px; margin-bottom: 16px; }
+
+  .review-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-style: italic;
+    line-height: 1.7;
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+  }
+
+  .review-author { display: flex; align-items: center; gap: 14px; }
+
+  .review-avatar {
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; color: var(--bg-dark); font-size: 0.9rem;
+  }
+
+  .review-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+  }
+
+  .review-date {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+
+  .review-quote {
+    position: absolute; top: 20px; right: 24px;
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    color: var(--gold);
+    opacity: 0.1;
+    line-height: 1;
+  }
+
+  /* ========== CONTACT ========== */
+  .contact { background: var(--bg-dark); }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+  }
+
+  .contact-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    margin-bottom: 24px;
+  }
+
+  .contact-item {
+    display: flex; gap: 16px; align-items: flex-start;
+    margin-bottom: 28px;
+  }
+
+  .contact-icon {
+    width: 44px; height: 44px;
+    border: 1px solid var(--border-gold);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+  }
+
+  .contact-item-label {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+  }
+
+  .contact-item-value {
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  .contact-hours {
+    margin-top: 36px;
+    padding: 24px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+  }
+
+  .contact-hours h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+  }
+
+  .contact-hours-row {
+    display: flex; justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+  }
+
+  .contact-hours-row:last-child { border-bottom: none; }
+  .contact-hours-row span:last-child { color: var(--text-primary); }
+
+  .contact-form { display: flex; flex-direction: column; gap: 16px; }
+
+  .contact-form h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+  }
+
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .form-group { display: flex; flex-direction: column; gap: 6px; }
+
+  .form-group label {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 14px 16px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+    font-family: 'Lato', sans-serif;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.3s;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--gold);
+  }
+
+  .form-group textarea { resize: vertical; min-height: 100px; }
+
+  .form-group select option { background: var(--bg-card); }
+
+  .btn-submit {
+    padding: 16px 40px;
+    background: var(--gold);
+    color: var(--bg-dark);
+    border: none;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s;
+    align-self: flex-start;
+  }
+
+  .btn-submit:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+  /* ========== FOOTER ========== */
+  .footer {
+    background: var(--bg-section);
+    border-top: 1px solid var(--border);
+    padding: 60px 0 30px;
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 50px;
+  }
+
+  .footer-brand .nav-logo { font-size: 1.4rem; margin-bottom: 16px; display: inline-block; }
+
+  .footer-brand p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    max-width: 300px;
+  }
+
+  .footer-social {
+    display: flex; gap: 12px; margin-top: 20px;
+  }
+
+  .footer-social a {
+    width: 40px; height: 40px;
+    border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+  }
+
+  .footer-social a:hover { border-color: var(--gold); color: var(--gold); }
+
+  .footer-col h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+
+  .footer-col ul { list-style: none; }
+
+  .footer-col ul li { margin-bottom: 10px; }
+
+  .footer-col ul li a {
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    transition: color 0.3s;
+  }
+
+  .footer-col ul li a:hover { color: var(--gold); }
+
+  .footer-bottom {
+    padding-top: 30px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .footer-bottom p {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+  }
+
+  /* ========== MODAL ========== */
+  .modal-overlay {
+    position: fixed; inset: 0; z-index: 2000;
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(8px);
+    display: none; align-items: center; justify-content: center;
+    padding: 24px;
+  }
+
+  .modal-overlay.active { display: flex; }
+
+  .modal {
+    background: var(--bg-card);
+    border: 1px solid var(--border-gold);
+    padding: 48px;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+  }
+
+  .modal-close {
+    position: absolute; top: 16px; right: 16px;
+    background: none; border: none;
+    color: var(--text-muted); font-size: 1.4rem;
+    cursor: pointer; transition: color 0.3s;
+  }
+
+  .modal-close:hover { color: var(--gold); }
+
+  .modal h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+  }
+
+  .modal p {
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+  }
+
+  .modal .check-icon {
+    font-size: 3rem;
+    margin-bottom: 16px;
+  }
+
+  /* ========== ANIMATIONS ========== */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+    40% { transform: translateX(-50%) translateY(-10px); }
+    60% { transform: translateX(-50%) translateY(-5px); }
+  }
+
+  .reveal {
+    opacity: 0; transform: translateY(40px);
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ========== RESPONSIVE ========== */
+  @media (max-width: 1024px) {
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .about-image { height: 350px; }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(3, 200px); }
+    .gallery-item:nth-child(1) { grid-column: span 2; }
+    .footer-top { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 768px) {
+    section { padding: 70px 0; }
+
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+
+    .nav-links.open {
+      display: flex; flex-direction: column;
+      position: absolute; top: 100%; left: 0; right: 0;
+      background: rgba(10,10,10,0.98);
+      padding: 24px;
+      gap: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .popular-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+    .gallery-item:nth-child(1) { grid-column: span 2; height: 250px; }
+    .gallery-item:nth-child(4) { grid-column: span 1; }
+    .gallery-item { height: 180px; }
+    .footer-top { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+    .about-stats { grid-template-columns: 1fr; gap: 16px; text-align: center; }
+    .reviews-grid { grid-template-columns: 1fr; }
+    .menu-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 480px) {
+    .hero-ctas { flex-direction: column; align-items: center; }
+    .btn-primary, .btn-outline { width: 100%; text-align: center; }
+    .popular-card { flex-direction: column; text-align: center; }
+    .popular-emoji { margin: 0 auto; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="#" class="nav-logo">LUNA <span>RESTAURANT</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#menu">Menü</a>
+      <a href="#hakkinda">Hakkında</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#yorumlar">Yorumlar</a>
+      <a href="#iletisim">İletişim</a>
+      <a href="#rezervasyon" class="nav-reserve">Rezervasyon</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menü">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="rezervasyon">
+  <div class="hero-decor"></div>
+  <div class="hero-decor"></div>
+  <div class="hero-decor"></div>
+  <div class="hero-content">
+    <div class="hero-badge">İstanbul'un Kalbinde</div>
+    <h1>LUNA<br><span class="thin">Restaurant</span></h1>
+    <p class="hero-tagline">Lezzet, zarafet ve unutulmaz anlar buluşuyor</p>
+    <div class="hero-ctas">
+      <button class="btn-primary" onclick="openModal()">Masa Ayırt</button>
+      <a href="#menu" class="btn-outline">Menüyü Keşfet</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+  </div>
+</section>
+
+<!-- POPULAR MENU -->
+<section class="popular" id="populer">
+  <div class="container">
+    <div class="popular-header reveal">
+      <p class="section-label">Öne Çıkan Lezzetler</p>
+      <h2 class="section-title">Popüler Menümüz</h2>
+      <div class="gold-line" style="margin: 20px auto;"></div>
+      <p class="section-subtitle" style="margin: 0 auto;">Şeflerimizin özenle hazırladığı, misafirlerimizin en çok tercih ettiği lezzetler</p>
+    </div>
+    <div class="popular-grid">
+      <div class="popular-card reveal">
+        <div class="popular-emoji">🥩</div>
+        <div class="popular-info">
+          <h3>Dana Bonfile</h3>
+          <p class="desc">Truffle yağı ile hazırlanan 28 gün dinlendirilmiş dana bonfile, mevsim sebzeleri ve patates püresi eşliğinde</p>
+          <span class="popular-price">₺890</span>
+        </div>
+        <span class="popular-tag">Şef Önerisi</span>
+      </div>
+      <div class="popular-card reveal">
+        <div class="popular-emoji">🦞</div>
+        <div class="popular-info">
+          <h3>Istakoz Thermidor</h3>
+          <p class="desc">Taze ıstakoz, gruyère peyniri ve Dijon hardalı ile fırında, safran risotto yanında</p>
+          <span class="popular-price">₺1.250</span>
+        </div>
+        <span class="popular-tag">Premium</span>
+      </div>
+      <div class="popular-card reveal">
+        <div class="popular-emoji">🍝</div>
+        <div class="popular-info">
+          <h3>Truffle Tagliatelle</h3>
+          <p class="desc">El yapımı tagliatelle, siyah truffle sosu, parmesan ve taze kekik ile</p>
+          <span class="popular-price">₺420</span>
+        </div>
+      </div>
+      <div class="popular-card reveal">
+        <div class="popular-emoji">🐟</div>
+        <div class="popular-info">
+          <h3>Levrek Fileto</h3>
+          <p class="desc">Akdeniz levreği, limon-zeytinyağı sosu, kuşkonmaz ve cherry domates ile</p>
+          <span class="popular-price">₺520</span>
+        </div>
+      </div>
+      <div class="popular-card reveal">
+        <div class="popular-emoji">🍰</div>
+        <div class="popular-info">
+          <h3>Salted Caramel Cheesecake</h3>
+          <p class="desc">Karamelli纽约 usulü cheesecake, tuzlu karamel sosu ve Antep fıstığı</p>
+          <span class="popular-price">₺210</span>
+        </div>
+      </div>
+      <div class="popular-card reveal">
+        <div class="popular-emoji">🍸</div>
+        <div class="popular-info">
+          <h3>Luna Signature Cocktail</h3>
+          <p class="desc">Japon viskisi, yuzu, bal şurubu ve edible gold ile hazırlanan imza kokteylimiz</p>
+          <span class="popular-price">₺320</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU CATEGORIES -->
+<section class="menu-categories" id="menu">
+  <div class="container">
+    <div class="menu-header reveal">
+      <p class="section-label">Detaylı Menü</p>
+      <h2 class="section-title">Lezzetlerimizi Keşfedin</h2>
+      <div class="gold-line" style="margin: 20px auto;"></div>
+    </div>
+    <div class="menu-tabs reveal">
+      <button class="menu-tab active" data-category="baslangic">Başlangıçlar</button>
+      <button class="menu-tab" data-category="ana">Ana Yemekler</button>
+      <button class="menu-tab" data-category="deniz">Deniz Ürünleri</button>
+      <button class="menu-tab" data-category="tatli">Tatlılar</button>
+      <button class="menu-tab" data-category="icecek">İçecekler</button>
+    </div>
+    <div class="menu-grid" id="menuGrid">
+      <!-- Filled by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="hakkinda">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image reveal">
+        <div class="about-image-inner">👨‍🍳</div>
+        <div class="about-image-accent"></div>
+      </div>
+      <div class="about-text reveal">
+        <p class="section-label">Hikayemiz</p>
+        <h2 class="section-title">Tutkuyla Pişiren<br>Ustalar</h2>
+        <div class="gold-line"></div>
+        <p>2018 yılında İstanbul'un kalbinde kapılarını açan Luna Restaurant, Türk mutfağının zengin mirasını modern gastronomi teknikleriyle buluşturuyor.</p>
+        <p>Şef Ahmet Kaya liderliğindeki mutfağımız, mevsimsel ve sürdürülebilir malzemeler kullanarak her tabakta bir hikaye anlatıyor. Bölgemizin çiftçileri ve balıkçılarıyla kurduğumuz güçlü iş birliği, sofralarımıza her gün en taze lezzetleri taşıyor.</p>
+        <p>Amacımız sadece yemek servisi yapmak değil; her misafirimize unutulmaz bir deneyim sunmaktır.</p>
+        <div class="about-stats">
+          <div class="about-stat">
+            <h3>7+</h3>
+            <p>Yıllık Tecrübe</p>
+          </div>
+          <div class="about-stat">
+            <h3>15K+</h3>
+            <p>Mutlu Misafir</p>
+          </div>
+          <div class="about-stat">
+            <h3>4.9</h3>
+            <p>Puan Ortalaması</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="galeri">
+  <div class="container">
+    <div class="gallery-header reveal">
+      <p class="section-label">Görsel Şölen</p>
+      <h2 class="section-title">Galerimiz</h2>
+      <div class="gold-line" style="margin: 20px auto;"></div>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item">🍽️<span class="gallery-label">Şef'in Tablesu</span></div>
+      <div class="gallery-item">🥂<span class="gallery-label">İç Mekan</span></div>
+      <div class="gallery-item">🌿<span class="gallery-label">Bahçe Alanı</span></div>
+      <div class="gallery-item">🎂<span class="gallery-label">Özel Etkinlikler</span></div>
+      <div class="gallery-item">🍷<span class="gallery-label">Şarap Koleksiyonu</span></div>
+      <div class="gallery-item">✨<span class="gallery-label">Romantik Akşam</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="yorumlar">
+  <div class="container">
+    <div class="reviews-header reveal">
+      <p class="section-label">Misafirlerimiz Diyor Ki</p>
+      <h2 class="section-title">Değerlendirmeler</h2>
+      <div class="gold-line" style="margin: 20px auto;"></div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★ ★ ★ ★ ★</div>
+        <p class="review-text">İstanbul'da yediğim en iyi yemek deneyimi. Dana bonfile muhteşemdi, servis kusursuzdu. Kesinlikle tekrar geleceğim.</p>
+        <div class="review-author">
+          <div class="review-avatar">EA</div>
+          <div>
+            <div class="review-name">Elif Aksoy</div>
+            <div class="review-date">Ağustos 2026</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★ ★ ★ ★ ★</div>
+        <p class="review-text">Eşimle yıldönümümüzü kutladık. Ortam, yemek ve servis her açıdan mükemmeldi. Luna Restaurant'sız bir İstanbul düşünemiyorum artık.</p>
+        <div class="review-author">
+          <div class="review-avatar">MY</div>
+          <div>
+            <div class="review-name">Mehmet Yılmaz</div>
+            <div class="review-date">Temmuz 2026</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★ ★ ★ ★ ★</div>
+        <p class="review-text">İş yemeği için tercih etmiştik, herkes çok memnun kaldı. Truffle tagliatelle favorim oldu. Personel son derece profesyonel ve ilgili.</p>
+        <div class="review-author">
+          <div class="review-avatar">SK</div>
+          <div>
+            <div class="review-name">Selin Korkmaz</div>
+            <div class="review-date">Haziran 2026</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="iletisim">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Bize Ulaşın</p>
+      <h2 class="section-title">İletişim & Rezervasyon</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Bizi Ziyaret Edin</h3>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-item-label">Adres</div>
+            <div class="contact-item-value">Beyoğlu, İstiklal Cad. No:42<br>34430 İstanbul, Türkiye</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-item-label">Telefon</div>
+            <div class="contact-item-value">+90 (212) 555 0142</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-item-label">E-posta</div>
+            <div class="contact-item-value">info@lunarestaurant.com</div>
+          </div>
+        </div>
+        <div class="contact-hours">
+          <h4>Çalışma Saatleri</h4>
+          <div class="contact-hours-row"><span>Pazartesi - Cuma</span><span>12:00 - 23:00</span></div>
+          <div class="contact-hours-row"><span>Cumartesi</span><span>11:00 - 00:00</span></div>
+          <div class="contact-hours-row"><span>Pazar</span><span>11:00 - 22:00</span></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <form class="contact-form" id="reservationForm" onsubmit="return handleReservation(event)">
+          <h3>Rezervasyon Formu</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Ad Soyad</label>
+              <input type="text" placeholder="Adınız Soyadınız" required>
+            </div>
+            <div class="form-group">
+              <label>Telefon</label>
+              <input type="tel" placeholder="+90 5XX XXX XX XX" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Tarih</label>
+              <input type="date" required>
+            </div>
+            <div class="form-group">
+              <label>Saat</label>
+              <select required>
+                <option value="">Saat seçin</option>
+                <option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option>
+                <option>14:00</option><option>14:30</option><option>18:00</option><option>18:30</option>
+                <option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option>
+                <option>21:00</option><option>21:30</option><option>22:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Kişi Sayısı</label>
+              <select required>
+                <option value="">Kişi seçin</option>
+                <option>1 Kişi</option><option>2 Kişi</option><option>3 Kişi</option>
+                <option>4 Kişi</option><option>5 Kişi</option><option>6 Kişi</option>
+                <option>7+ Kişi</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Özel Not</label>
+              <input type="text" placeholder="Doğum günü, alerji vb.">
+            </div>
+          </div>
+          <button type="submit" class="btn-submit">Rezervasyon Yap</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">LUNA <span>RESTAURANT</span></a>
+        <p>İstanbul'un kalbinde, lezzet ve zarafetin buluştuğu adres. 2018'den beri unutulmaz gastronomi deneyimleri sunuyoruz.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Keşfet</h4>
+        <ul>
+          <li><a href="#menu">Menü</a></li>
+          <li><a href="#hakkinda">Hakkımızda</a></li>
+          <li><a href="#galeri">Galeri</a></li>
+          <li><a href="#yorumlar">Yorumlar</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Hizmetler</h4>
+        <ul>
+          <li><a href="#">Özel Etkinlikler</a></li>
+          <li><a href="#">Kurumsal Yemek</a></li>
+          <li><a href="#">Özel Menü</a></li>
+          <li><a href="#">Wine Pairing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>İletişim</h4>
+        <ul>
+          <li><a href="tel:+902125550142">+90 (212) 555 0142</a></li>
+          <li><a href="mailto:info@lunarestaurant.com">info@lunarestaurant.com</a></li>
+          <li><a href="#">Beyoğlu, İstanbul</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Luna Restaurant. Tüm hakları saklıdır.</p>
+      <p>Tasarım: <a href="#" style="color: var(--gold);">Luna Digital</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- RESERVATION MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">&times;</button>
+    <div class="check-icon">✅</div>
+    <h2>Rezervasyon Alındı!</h2>
+    <p>En kısa sürede sizinle iletişime geçeceğiz. Bizi tercih ettiğiniz için teşekkür ederiz.</p>
+    <button class="btn-primary" onclick="closeModal()">Tamam</button>
+  </div>
+</div>
+
+<script>
+// Menu data
+const menuData = {
+  baslangic: [
+    { name: "Karides Tempura", desc: "Taze karides, tempura hamuru, wasabi mayo", price: "₺280" },
+    { name: "Bruschetta Trio", desc: "Domates-fesleğen, avokado-nar, mantar-tereyağı", price: "₺190" },
+    { name: "Dana Tartar", desc: "Çiğ dana eti, kapari, cornichon, truffle aioli", price: "₺320" },
+    { name: "Çoban Salata", desc: "Mevsim yeşillikleri, nar ekşisi, zeytinyağı", price: "₺140" },
+    { name: "Közlenmiş Patlıcan", desc: "Baba ganuş, nar, susam, pide ekmeği", price: "₺160" },
+    { name: "Mantar Çorbası", desc: "Miks mantar, truffle yağı, krem şanti", price: "₺180" }
+  ],
+  ana: [
+    { name: "Dana Bonfile", desc: "28 gün dinlendirilmiş, truffle yağı, patates püresi", price: "₺890" },
+    { name: "Kuzu Pirzola", desc: "Dill-marine kuzu pirzola, sebze graten, rosemary jus", price: "₺780" },
+    { name: "Truffle Tagliatelle", desc: "El yapımı makarna, siyah truffle, parmesan", price: "₺420" },
+    { name: "Risotto ai Funghi", desc: "İtalyan risotto, porcini mantar, truffle oil", price: "₺360" },
+    { name: "Kuzu İncik", desc: "8 saat pişirilmiş kuzu incik, pürüzlü sebze, bordelaise", price: "₺720" },
+    { name: "DanaShort Rib", desc: "Biberiyeli dana kaburga, polenta,红酒 sosu", price: "₺680" }
+  ],
+  deniz: [
+    { name: "Istakoz Thermidor", desc: "Taze ıstakoz, gruyère, safran risotto", price: "₺1.250" },
+    { name: "Levrek Fileto", desc: "Akdeniz levreği, limon-zeytinyağı, kuşkonmaz", price: "₺520" },
+    { name: "Karides Bourbon", desc: "Bourbon sosunda karides, sarımsaklı pilav", price: "₺480" },
+    { name: "Levrek Dolma", desc: "Zeytinyağlı levrek dolma, bulgur pilavı", price: "₺380" },
+    { name: "Palamut Tava", desc: "Mevsim palamut, roka salatası, limonlu mayo", price: "₺340" },
+    { name: "Karides Güveç", desc: "Domates sosunda karides, kaşar peynirli", price: "₺440" }
+  ],
+  tatli: [
+    { name: "Salted Caramel Cheesecake", desc: "纽约 usulü, tuzlu karamel, Antep fıstığı", price: "₺210" },
+    { name: "Çikolata Fondant", desc: "Sıcak çikolata cake, vanilyalı dondurma", price: "₺190" },
+    { name: "Tiramisu", desc: "İtalyan usulü, mascarpone, mascarpone", price: "₺180" },
+    { name: "Künefe", desc: "Geleneksel Antep fıstıklı künefe, kaymak", price: "₺160" },
+    { name: "Panna Cotta", desc: "Vanilya panna cotta, mevsim meyveleri", price: "₺170" },
+    { name: "Luna Special", desc: "Çikolata ganaj, gold leaf, إطلاق", price: "₺240" }
+  ],
+  icecek: [
+    { name: "Luna Signature", desc: "Japon viskisi, yuzu, bal, edible gold", price: "₺320" },
+    { name: "Negroni", desc: "Gin, Campari, sweet vermouth, portakal kabuğu", price: "₺260" },
+    { name: "Margarita Classique", desc: "Tequila, triple sec, lime, tuz", price: "₺240" },
+    { name: "Şarap Seçkisi", desc: "Günlük değişen 60+ şişe koleksiyonumuzdan", price: "₺180'den" },
+    { name: "Craft Bira", desc: "Yerel craft bira seçkimiz", price: "₺120" },
+    { name: "Meyve Taze Sıkma", desc: "Portakal, limon, greyfurt, karıkavun", price: "₺90" }
+  ]
+};
+
+// Render menu
+function renderMenu(category) {
+  const grid = document.getElementById('menuGrid');
+  const items = menuData[category];
+  grid.innerHTML = items.map(item => `
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>${item.name}</h4>
+        <p>${item.desc}</p>
+      </div>
+      <div class="menu-item-dots"></div>
+      <div class="menu-item-price">${item.price}</div>
+    </div>
+  `).join('');
+}
+
+// Menu tabs
+document.querySelectorAll('.menu-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    renderMenu(tab.dataset.category);
+  });
+});
+
+// Init menu
+renderMenu('baslangic');
+
+// Navbar scroll
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 80);
+});
+
+// Hamburger
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+});
+
+// Close mobile menu on link click
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => navLinks.classList.remove('open'));
+});
+
+// Reveal on scroll
+const reveals = document.querySelectorAll('.reveal');
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+reveals.forEach(el => revealObserver.observe(el));
+
+// Modal
+function openModal() {
+  document.getElementById('modalOverlay').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  document.getElementById('modalOverlay').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('modalOverlay').addEventListener('click', (e) => {
+  if (e.target === e.currentTarget) closeModal();
+});
+
+// Reservation form
+function handleReservation(e) {
+  e.preventDefault();
+  openModal();
+  e.target.reset();
+  return false;
+}
+
+// Close modal on Escape
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeModal();
+});
+</script>
+</body>
+</html>

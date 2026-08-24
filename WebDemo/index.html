@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>newmediatrx | Modern Web Sitesi Tasarımı</title>
+  <meta name="description" content="Kişisel markalar, işletmeler ve özel projeler için modern, responsive ve kullanıcı odaklı web siteleri.">
+  <meta name="keywords" content="web tasarım, modern web sitesi, responsive tasarım, web developer, kurumsal web sitesi, portföy sitesi">
+  <meta property="og:title" content="newmediatrx | Modern Web Sitesi Tasarımı">
+  <meta property="og:description" content="Kişisel markalar, işletmeler ve özel projeler için modern, responsive ve kullanıcı odaklı web siteleri.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0a0a0f">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">NEWMEDIATRX</div>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-logo">
+        <img src="assets/logo.jpg" alt="newmediatrx" class="nav-logo-img">
+        <span class="logo-text">newmediatrx</span>
+        <span class="logo-sub">Web Designer & Developer</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link">Ana Sayfa</a></li>
+        <li><a href="#services" class="nav-link">Hizmetler</a></li>
+        <li><a href="#demos" class="nav-link">Demolar</a></li>
+        <li><a href="#process" class="nav-link">Süreç</a></li>
+        <li><a href="#about" class="nav-link">Hakkımda</a></li>
+        <li><a href="#faq" class="nav-link">SSS</a></li>
+        <li><a href="#calculator" class="nav-link">Fiyat Hesapla</a></li>
+        <li><a href="#contact" class="nav-link">İletişim</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Proje Başlat <span class="arrow">→</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-links">
+      <li><a href="#hero" class="mobile-link">Ana Sayfa</a></li>
+      <li><a href="#services" class="mobile-link">Hizmetler</a></li>
+      <li><a href="#demos" class="mobile-link">Demolar</a></li>
+      <li><a href="#process" class="mobile-link">Süreç</a></li>
+      <li><a href="#about" class="mobile-link">Hakkımda</a></li>
+      <li><a href="#faq" class="mobile-link">SSS</a></li>
+      <li><a href="#calculator" class="mobile-link">Fiyat Hesapla</a></li>
+      <li><a href="#contact" class="mobile-link">İletişim</a></li>
+    </ul>
+    <a href="#contact" class="mobile-cta">Proje Başlat →</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="gradient-blob blob-1"></div>
+      <div class="gradient-blob blob-2"></div>
+      <div class="gradient-blob blob-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <div class="hero-badge reveal">
+          <span class="badge-icon">✦</span> İsteğe Özel Web Siteleri
+        </div>
+        <h1 class="hero-title reveal">
+          Markan için sadece bir web sitesi değil, <span class="gradient-text">güçlü bir dijital vitrin</span> oluşturuyorum.
+        </h1>
+        <p class="hero-desc reveal">
+          Kişisel markalar, işletmeler, restoranlar, portföyler ve farklı ihtiyaçlara özel modern, hızlı ve mobil uyumlu web siteleri hazırlıyorum.
+        </p>
+        <div class="hero-buttons reveal">
+          <a href="#demos" class="btn btn-primary">
+            Demoları İncele <span class="arrow">→</span>
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            Proje Başlat <span class="arrow">↗</span>
+          </a>
+        </div>
+        <div class="hero-features reveal">
+          <div class="hero-feature"><span class="check">✓</span> Mobil Uyumlu</div>
+          <div class="hero-feature"><span class="check">✓</span> Modern Tasarım</div>
+          <div class="hero-feature"><span class="check">✓</span> HTML / CSS / JavaScript</div>
+          <div class="hero-feature"><span class="check">✓</span> İsteğe Özel Tasarım</div>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="browser-mockup hero-mockup">
+          <div class="browser-header">
+            <div class="browser-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="browser-url">
+              <span class="lock-icon">🔒</span> salmistyn.com
+            </div>
+          </div>
+          <div class="browser-content">
+            <div class="mock-site">
+              <div class="mock-nav"></div>
+              <div class="mock-hero-area">
+                <div class="mock-line long"></div>
+                <div class="mock-line medium"></div>
+                <div class="mock-line short"></div>
+                <div class="mock-btn"></div>
+              </div>
+              <div class="mock-cards">
+                <div class="mock-card"></div>
+                <div class="mock-card"></div>
+                <div class="mock-card"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero Stats -->
+  <section class="hero-stats">
+    <div class="container">
+      <div class="stats-grid reveal">
+        <div class="stat-item">
+          <span class="stat-num">01</span>
+          <span class="stat-label">Özgün Tasarım</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">02</span>
+          <span class="stat-label">Responsive</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">03</span>
+          <span class="stat-label">Hızlı Teslim</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">04</span>
+          <span class="stat-label">Kaynak Dosyaları</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Hizmetler</span>
+        <h2 class="section-title">İhtiyacına uygun web sitesini <span class="gradient-text">birlikte oluşturalım.</span></h2>
+        <p class="section-desc">Hazır bir şablonu kopyalamak yerine, projenin amacına ve tarzına göre özel tasarımlar oluşturuyorum.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card glass-card reveal" data-delay="0">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <span class="service-num">01</span>
+          <h3 class="service-title">Kurumsal Web Sitesi</h3>
+          <p class="service-desc">Şirketler ve markalar için profesyonel tanıtım siteleri.</p>
+        </div>
+        <div class="service-card glass-card reveal" data-delay="1">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <span class="service-num">02</span>
+          <h3 class="service-title">Kişisel Web Sitesi</h3>
+          <p class="service-desc">Kişisel marka, CV, freelancer ve profesyonel portföy siteleri.</p>
+        </div>
+        <div class="service-card glass-card reveal" data-delay="2">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8zM6 1v3M10 1v3M14 1v3"/></svg>
+          </div>
+          <span class="service-num">03</span>
+          <h3 class="service-title">Restoran & Kafe</h3>
+          <p class="service-desc">Menü, galeri, iletişim ve işletme bilgilerini öne çıkaran modern siteler.</p>
+        </div>
+        <div class="service-card glass-card reveal" data-delay="3">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <span class="service-num">04</span>
+          <h3 class="service-title">Portföy Sitesi</h3>
+          <p class="service-desc">Tasarımcılar, yazılımcılar, fotoğrafçılar ve içerik üreticileri için.</p>
+        </div>
+        <div class="service-card glass-card reveal" data-delay="4">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+          </div>
+          <span class="service-num">05</span>
+          <h3 class="service-title">İşletme Web Sitesi</h3>
+          <p class="service-desc">Güzellik salonu, emlak, danışmanlık, ajans ve farklı işletmelere özel.</p>
+        </div>
+        <div class="service-card glass-card reveal" data-delay="5">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          </div>
+          <span class="service-num">06</span>
+          <h3 class="service-title">Özel Proje</h3>
+          <p class="service-desc">Aklındaki farklı web sitesi fikrini birlikte tasarlayıp geliştirme.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demos Section -->
+  <section class="demos" id="demos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Demolar</span>
+        <h2 class="section-title">Nasıl bir site <span class="gradient-text">istiyorsun?</span></h2>
+        <p class="section-desc">Aşağıdaki örnekleri inceleyerek sana uygun tasarım tarzını keşfedebilirsin.</p>
+      </div>
+      <div class="demo-filters reveal">
+        <button class="filter-btn active" data-filter="all">Tümü</button>
+        <button class="filter-btn" data-filter="restoran">Restoran</button>
+        <button class="filter-btn" data-filter="kisisel">Kişisel</button>
+        <button class="filter-btn" data-filter="business">Business</button>
+        <button class="filter-btn" data-filter="isletme">İşletme</button>
+      </div>
+      <div class="demos-grid" id="demosGrid">
+        <!-- Demo 1: Restaurant -->
+        <div class="demo-card glass-card reveal" data-category="restoran">
+          <div class="demo-browser">
+            <div class="browser-header">
+              <div class="browser-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="browser-url"><span class="lock-icon">🔒</span> luna-restaurant.com</div>
+            </div>
+            <div class="demo-preview" id="demoPreview1">
+              <div class="demo-mini">
+                <div class="mini-nav"></div>
+                <div class="mini-hero restaurant-mini"></div>
+                <div class="mini-cards">
+                  <div class="mini-card"></div>
+                  <div class="mini-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="demo-info">
+            <span class="demo-category">Restoran & Kafe</span>
+            <h3 class="demo-title">LUNA RESTAURANT</h3>
+            <p class="demo-desc">Modern lüks restoran sitesi. Menü, galeri, rezervasyon ve więcej.</p>
+            <button class="btn btn-primary demo-btn" data-demo="restaurant">Demoyu Gör →</button>
+          </div>
+        </div>
+        <!-- Demo 2: Portfolio -->
+        <div class="demo-card glass-card reveal" data-category="kisisel">
+          <div class="demo-browser">
+            <div class="browser-header">
+              <div class="browser-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="browser-url"><span class="lock-icon">🔒</span> alex-portfolio.dev</div>
+            </div>
+            <div class="demo-preview" id="demoPreview2">
+              <div class="demo-mini">
+                <div class="mini-nav"></div>
+                <div class="mini-hero portfolio-mini"></div>
+                <div class="mini-cards">
+                  <div class="mini-card"></div>
+                  <div class="mini-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="demo-info">
+            <span class="demo-category">Kişisel / Freelancer</span>
+            <h3 class="demo-title">ALEX PORTFOLIO</h3>
+            <p class="demo-desc">Modern kişisel portföy sitesi. Hero, yetenekler, projeler ve iletişim.</p>
+            <button class="btn btn-primary demo-btn" data-demo="portfolio">Demoyu Gör →</button>
+          </div>
+        </div>
+        <!-- Demo 3: Business -->
+        <div class="demo-card glass-card reveal" data-category="business">
+          <div class="demo-browser">
+            <div class="browser-header">
+              <div class="browser-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="browser-url"><span class="lock-icon">🔒</span> nova-digital.io</div>
+            </div>
+            <div class="demo-preview" id="demoPreview3">
+              <div class="demo-mini">
+                <div class="mini-nav"></div>
+                <div class="mini-hero business-mini"></div>
+                <div class="mini-cards">
+                  <div class="mini-card"></div>
+                  <div class="mini-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="demo-info">
+            <span class="demo-category">Business / Kurumsal</span>
+            <h3 class="demo-title">NOVA DIGITAL</h3>
+            <p class="demo-desc">Dijital ajans için premium kurumsal site. Hizmetler, çalışmalar, referanslar.</p>
+            <button class="btn btn-primary demo-btn" data-demo="business">Demoyu Gör →</button>
+          </div>
+        </div>
+        <!-- Demo 4: Beauty -->
+        <div class="demo-card glass-card reveal" data-category="isletme">
+          <div class="demo-browser">
+            <div class="browser-header">
+              <div class="browser-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="browser-url"><span class="lock-icon">🔒</span> velora-beauty.com</div>
+            </div>
+            <div class="demo-preview" id="demoPreview4">
+              <div class="demo-mini">
+                <div class="mini-nav"></div>
+                <div class="mini-hero beauty-mini"></div>
+                <div class="mini-cards">
+                  <div class="mini-card"></div>
+                  <div class="mini-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="demo-info">
+            <span class="demo-category">Güzellik / İşletme</span>
+            <h3 class="demo-title">VELORA BEAUTY</h3>
+            <p class="demo-desc">Premium güzellik merkezi sitesi. Hizmetler, fiyatlar, galeri ve randevu.</p>
+            <button class="btn btn-primary demo-btn" data-demo="beauty">Demoyu Gör →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo Modal -->
+  <div class="demo-modal" id="demoModal">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <div class="modal-browser-bar">
+          <div class="browser-dots">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+          </div>
+          <div class="modal-url" id="modalUrl">luna-restaurant.com</div>
+        </div>
+        <div class="modal-actions">
+          <button class="modal-btn" id="modalFullscreen" title="Tam Ekran">⛶</button>
+          <button class="modal-btn modal-close" id="modalClose" title="Kapat">✕</button>
+        </div>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <iframe id="modalIframe" src="" frameborder="0"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why Me Section -->
+  <section class="why-me" id="why-me">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Neden Ben?</span>
+        <h2 class="section-title">Hazır şablon değil, <span class="gradient-text">sana özel tasarım.</span></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card glass-card reveal" data-delay="0">
+          <div class="why-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+          </div>
+          <h3>Tasarım</h3>
+          <p>Projenin tarzına uygun özgün görünüm.</p>
+        </div>
+        <div class="why-card glass-card reveal" data-delay="1">
+          <div class="why-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12" y2="18.01"/></svg>
+          </div>
+          <h3>Responsive</h3>
+          <p>Telefon, tablet ve bilgisayarda kusursuz görünüm.</p>
+        </div>
+        <div class="why-card glass-card reveal" data-delay="2">
+          <div class="why-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13,2 3,14 12,14 11,22 21,10 12,10"/></svg>
+          </div>
+          <h3>Performans</h3>
+          <p>Gereksiz kodlardan uzak, hızlı açılan yapı.</p>
+        </div>
+        <div class="why-card glass-card reveal" data-delay="3">
+          <div class="why-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22,4 12,14.01 9,11.01"/></svg>
+          </div>
+          <h3>Teslim</h3>
+          <p>Tam proje kaynak dosyaları teslim edilir.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Süreç</span>
+        <h2 class="section-title">Nasıl <span class="gradient-text">çalışıyoruz?</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal" data-delay="0">
+          <div class="timeline-marker"><span>01</span></div>
+          <div class="timeline-content glass-card">
+            <h3>İhtiyacını Dinliyorum</h3>
+            <p>Nasıl bir site istediğini ve hedefini öğreniyorum.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-delay="1">
+          <div class="timeline-marker"><span>02</span></div>
+          <div class="timeline-content glass-card">
+            <h3>Tasarımı Oluşturuyorum</h3>
+            <p>İçeriğe ve markaya uygun modern tasarım hazırlanıyor.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-delay="2">
+          <div class="timeline-marker"><span>03</span></div>
+          <div class="timeline-content glass-card">
+            <h3>Geliştiriyorum</h3>
+            <p>HTML, CSS ve JavaScript ile site kodlanıyor.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-delay="3">
+          <div class="timeline-marker"><span>04</span></div>
+          <div class="timeline-content glass-card">
+            <h3>Kontrol Ediyorum</h3>
+            <p>Mobil, tablet ve masaüstünde test ediliyor.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-delay="4">
+          <div class="timeline-marker"><span>05</span></div>
+          <div class="timeline-content glass-card">
+            <h3>Teslim Ediyorum</h3>
+            <p>Tamamlanan proje kaynak dosyalarıyla birlikte teslim ediliyor.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee Section -->
+  <section class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span>Web Tasarım</span><span class="marquee-dot">◆</span>
+        <span>Responsive Tasarım</span><span class="marquee-dot">◆</span>
+        <span>Landing Page</span><span class="marquee-dot">◆</span>
+        <span>Kişisel Web Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Portföy</span><span class="marquee-dot">◆</span>
+        <span>Kurumsal Web Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Restoran Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Kafe Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Güzellik Salonu</span><span class="marquee-dot">◆</span>
+        <span>Emlak Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Danışmanlık Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Ajans Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Freelancer Sitesi</span><span class="marquee-dot">◆</span>
+        <span>İşletme Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Özel Web Projeleri</span><span class="marquee-dot">◆</span>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        <span>Web Tasarım</span><span class="marquee-dot">◆</span>
+        <span>Responsive Tasarım</span><span class="marquee-dot">◆</span>
+        <span>Landing Page</span><span class="marquee-dot">◆</span>
+        <span>Kişisel Web Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Portföy</span><span class="marquee-dot">◆</span>
+        <span>Kurumsal Web Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Restoran Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Kafe Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Güzellik Salonu</span><span class="marquee-dot">◆</span>
+        <span>Emlak Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Danışmanlık Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Ajans Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Freelancer Sitesi</span><span class="marquee-dot">◆</span>
+        <span>İşletme Sitesi</span><span class="marquee-dot">◆</span>
+        <span>Özel Web Projeleri</span><span class="marquee-dot">◆</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-pill reveal">✓ HTML5</div>
+        <div class="feature-pill reveal">✓ CSS3</div>
+        <div class="feature-pill reveal">✓ JavaScript</div>
+        <div class="feature-pill reveal">✓ Responsive Tasarım</div>
+        <div class="feature-pill reveal">✓ Mobil Uyumluluk</div>
+        <div class="feature-pill reveal">✓ Tablet Uyumluluk</div>
+        <div class="feature-pill reveal">✓ Masaüstü Uyumluluk</div>
+        <div class="feature-pill reveal">✓ Modern Animasyonlar</div>
+        <div class="feature-pill reveal">✓ Smooth Scroll</div>
+        <div class="feature-pill reveal">✓ SEO Dostu Yapı</div>
+        <div class="feature-pill reveal">✓ Sosyal Medya Entegrasyonu</div>
+        <div class="feature-pill reveal">✓ İletişim Alanları</div>
+        <div class="feature-pill reveal">✓ Kaynak Dosyaları</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <span class="section-tag">Hakkımda</span>
+          <h2 class="section-title">Web sitelerini sadece kodlamıyorum, <span class="gradient-text">amacına göre tasarlıyorum.</span></h2>
+          <p class="about-desc">Ben newmediatrx. Modern ve kullanıcı odaklı web siteleri hazırlıyorum. Kişisel markalardan işletmelere, portföylerden kurumsal projelere kadar farklı ihtiyaçlara özel web deneyimleri oluşturuyorum.</p>
+          <div class="about-tags">
+            <span class="about-tag">Web Tasarım</span>
+            <span class="about-tag">Frontend</span>
+            <span class="about-tag">UI / UX</span>
+            <span class="about-tag">Responsive Development</span>
+          </div>
+        </div>
+        <div class="about-visual reveal">
+          <div class="about-globe">
+            <div class="globe-ring ring-1"></div>
+            <div class="globe-ring ring-2"></div>
+            <div class="globe-ring ring-3"></div>
+            <div class="globe-center">
+              <span>S</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Yorumlar</span>
+        <h2 class="section-title">Müşterilerim <span class="gradient-text">ne diyor?</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card glass-card reveal" data-delay="0">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"İstediğim tasarımı gerçekten güzel şekilde uyguladı. Mobil görünümü de çok başarılı."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">M</div>
+            <div>
+              <span class="author-name">Mert K.</span>
+              <span class="author-role">İşletme Sahibi</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card glass-card reveal" data-delay="1">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Site beklediğimden çok daha modern oldu. İletişim süreci de gayet iyiydi."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">E</div>
+            <div>
+              <span class="author-name">Ece Y.</span>
+              <span class="author-role">Freelancer</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card glass-card reveal" data-delay="2">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"İşletmem için istediğim tasarımı hızlı şekilde hazırladı."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">B</div>
+            <div>
+              <span class="author-name">Burak T.</span>
+              <span class="author-role">Restoran Sahibi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="testimonials-note reveal">* Örnek/demo yorumlardır.</p>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">SSS</span>
+        <h2 class="section-title">Sıkça Sorulan <span class="gradient-text">Sorular</span></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal" data-delay="0">
+          <button class="faq-question">
+            <span>Siteyi ne kadar sürede hazırlıyorsun?</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Projenin kapsamına ve karmaşıklığına göre süre değişiklik gösterir. Genel olarak basit bir tanıtım sitesi 3-5 iş gününde, daha kapsamlı projeler 1-2 haftada tamamlanır. Süre konusunda detaylı bilgiyi projenizi anlattığınızda verebilirim.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal" data-delay="1">
+          <button class="faq-question">
+            <span>Mobil uyumlu oluyor mu?</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Evet, hazırladığım tüm web siteleri tamamen responsive (mobil uyumludur). Telefon, tablet ve masaüstü bilgisayarlarda kusursuz görünür.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal" data-delay="2">
+          <button class="faq-question">
+            <span>İstediğim tasarımı yaptırabilir miyim?</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Tabii ki. Sizin isteklerinize göre tasarım oluşturulur. Referans olarak beğendiğiniz siteleri paylaşabilirsiniz. İsteğinize ve markanıza uygun özgün bir tasarım hazırlanır.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal" data-delay="3">
+          <button class="faq-question">
+            <span>Kaynak kodları teslim ediliyor mu?</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Evet, proje tamamlandıktan sonra tüm HTML, CSS ve JavaScript kaynak dosyaları teslim edilir. Dosyalar size ait olur, dilediğiniz gibi kullanabilirsiniz.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal" data-delay="4">
+          <button class="faq-question">
+            <span>Sonradan değişiklik yapılabilir mi?</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Evet, teslim sonrası belirli bir süre revizyon desteği sağlıyorum. Ayrıca ileride yapmak istediğiniz değişiklikler için de destek alabilirsiniz.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal" data-delay="5">
+          <button class="faq-question">
+            <span>Hangi tür siteleri yapıyorsunuz?</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Kişisel web siteleri, portföy siteleri, kurumsal web siteleri, restoran & kafe siteleri, güzellik & işletme siteleri, landing page'ler ve özel web projeleri hazırlıyorum.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Fiyatlandırma</span>
+        <h2 class="section-title">Her proje <span class="gradient-text">aynı değildir.</span></h2>
+        <p class="section-desc">İhtiyacına, sayfa sayısına ve tasarım detaylarına göre sana özel fiyatlandırma oluşturuyorum.</p>
+      </div>
+      <div class="pricing-cta reveal">
+        <a href="#contact" class="btn btn-primary btn-lg">
+          Projem İçin Teklif Al <span class="arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Price Calculator Section -->
+  <section class="calculator-section" id="calculator">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Fiyat Hesaplama</span>
+        <h2 class="section-title">Web sitenin tahmini maliyetini <span class="gradient-text">hesapla</span></h2>
+        <p class="section-desc">Aklındaki web sitesini birkaç adımda anlat, sana yaklaşık bir fiyat aralığı gösterelim.</p>
+      </div>
+
+      <div class="calc-wrapper">
+        <!-- Left: Steps -->
+        <div class="calc-steps">
+          <!-- Progress -->
+          <div class="calc-progress reveal">
+            <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+            <span class="progress-text" id="progressText">1 / 5</span>
+          </div>
+
+          <!-- Step 1: Project Type -->
+          <div class="calc-step active" data-step="1">
+            <h3 class="step-title"><span class="step-num">01</span> Ne tür bir site istiyorsun?</h3>
+            <div class="step-options project-types">
+              <button class="calc-option" data-value="corporate">
+                <span class="option-icon">🏢</span>
+                <span class="option-label">Kurumsal</span>
+                <span class="option-desc">Şirket veya marka tanıtım sitesi</span>
+              </button>
+              <button class="calc-option" data-value="personal">
+                <span class="option-icon">👤</span>
+                <span class="option-label">Kişisel</span>
+                <span class="option-desc">Kişisel marka, CV veya portföy</span>
+              </button>
+              <button class="calc-option" data-value="restaurant">
+                <span class="option-icon">🍽️</span>
+                <span class="option-label">Restoran / Kafe</span>
+                <span class="option-desc">Menü, galeri ve işletme sitesi</span>
+              </button>
+              <button class="calc-option" data-value="business">
+                <span class="option-icon">💼</span>
+                <span class="option-label">Business</span>
+                <span class="option-desc">Profesyonel işletme veya hizmet sitesi</span>
+              </button>
+              <button class="calc-option" data-value="portfolio">
+                <span class="option-icon">🎨</span>
+                <span class="option-label">Portföy</span>
+                <span class="option-desc">Tasarımcı, yazılımcı veya içerik üreticisi</span>
+              </button>
+              <button class="calc-option" data-value="landing">
+                <span class="option-icon">🚀</span>
+                <span class="option-label">Landing Page</span>
+                <span class="option-desc">Tek ürün, hizmet veya kampanya sayfası</span>
+              </button>
+              <button class="calc-option" data-value="custom">
+                <span class="option-icon">✦</span>
+                <span class="option-label">Özel Proje</span>
+                <span class="option-desc">Farklı bir web sitesi fikri</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 2: Page Count -->
+          <div class="calc-step" data-step="2">
+            <h3 class="step-title"><span class="step-num">02</span> Yaklaşık kaç sayfalık bir site istiyorsun?</h3>
+            <div class="step-options page-options">
+              <button class="calc-option" data-value="1">
+                <span class="option-label">1 Sayfa</span>
+              </button>
+              <button class="calc-option" data-value="2-3">
+                <span class="option-label">2–3 Sayfa</span>
+              </button>
+              <button class="calc-option" data-value="4-5">
+                <span class="option-label">4–5 Sayfa</span>
+              </button>
+              <button class="calc-option" data-value="6-8">
+                <span class="option-label">6–8 Sayfa</span>
+              </button>
+              <button class="calc-option" data-value="9-12">
+                <span class="option-label">9–12 Sayfa</span>
+              </button>
+              <button class="calc-option" data-value="12+">
+                <span class="option-label">12+ Sayfa</span>
+              </button>
+            </div>
+            <div class="custom-page-input">
+              <label class="custom-label">
+                <input type="checkbox" id="customPageCheck"> Tam olarak biliyorum
+              </label>
+              <div class="custom-input-wrap" id="customPageWrap" style="display:none">
+                <input type="number" id="customPageInput" min="1" max="50" placeholder="Sayfa sayısı">
+                <button class="btn btn-sm" id="customPageBtn">Onayla</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3: Features -->
+          <div class="calc-step" data-step="3">
+            <h3 class="step-title"><span class="step-num">03</span> Hangi özellikler olsun?</h3>
+            <div class="features-group">
+              <h4 class="features-subtitle">Temel özellikler</h4>
+              <div class="step-options features-options">
+                <label class="calc-check"><input type="checkbox" value="contact-form" data-price="50"><span class="checkmark"></span>İletişim formu <span class="feature-price">+50 ₺</span></label>
+                <label class="calc-check"><input type="checkbox" value="whatsapp" data-price="50"><span class="checkmark"></span>WhatsApp butonu <span class="feature-price">+50 ₺</span></label>
+                <label class="calc-check"><input type="checkbox" value="maps" data-price="50"><span class="checkmark"></span>Google Maps <span class="feature-price">+50 ₺</span></label>
+                <label class="calc-check"><input type="checkbox" value="social" data-price="0"><span class="checkmark"></span>Sosyal medya bağlantıları <span class="feature-price">Dahil</span></label>
+                <label class="calc-check"><input type="checkbox" value="gallery" data-price="100"><span class="checkmark"></span>Galeri <span class="feature-price">+100 ₺</span></label>
+                <label class="calc-check"><input type="checkbox" value="menu" data-price="100"><span class="checkmark"></span>Menü / hizmetler bölümü <span class="feature-price">+100 ₺</span></label>
+                <label class="calc-check"><input type="checkbox" value="blog" data-price="200"><span class="checkmark"></span>Blog <span class="feature-price">+200 ₺</span></label>
+                <label class="calc-check"><input type="checkbox" value="reviews" data-price="100"><span class="checkmark"></span>Yorumlar <span class="feature-price">+100 ₺</span></label>
+                <label class="calc-check"><input type="checkbox" value="faq" data-price="50"><span class="checkmark"></span>SSS <span class="feature-price">+50 ₺</span></label>
+              </div>
+            </div>
+            <div class="features-group">
+              <h4 class="features-subtitle">Ek özellikler</h4>
+              <div class="step-options features-options">
+                <label class="calc-check"><input type="checkbox" value="custom-form" data-price="150"><span class="checkmark"></span>Özel form sistemi <span class="feature-price">+150 ₺</span></label>
+                <label class="calc-check"><input type="checkbox" value="catalog" data-price="200"><span class="checkmark"></span>Ürün kataloğu <span class="feature-price">+200 ₺</span></label>
+                <label class="calc-check"><input type="checkbox" value="multilang" data-price="250"><span class="checkmark"></span>Çoklu dil <span class="feature-price">+250 ₺</span></label>
+                <label class="calc-check"><input type="checkbox" value="animations" data-price="150"><span class="checkmark"></span>Özel animasyonlar <span class="feature-price">+150 ₺</span></label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 4: Design Level -->
+          <div class="calc-step" data-step="4">
+            <h3 class="step-title"><span class="step-num">04</span> Nasıl bir tasarım istiyorsun?</h3>
+            <div class="step-options design-options">
+              <button class="calc-option design-option" data-value="standard">
+                <span class="option-label">Standart</span>
+                <span class="option-desc">Temiz, modern ve sade tasarım</span>
+                <span class="option-multiplier">× 1.00</span>
+              </button>
+              <button class="calc-option design-option" data-value="modern">
+                <span class="option-label">Modern</span>
+                <span class="option-desc">Daha fazla özel tasarım ve animasyon</span>
+                <span class="option-multiplier">× 1.20</span>
+              </button>
+              <button class="calc-option design-option" data-value="premium">
+                <span class="option-label">Premium</span>
+                <span class="option-desc">Detaylı UI/UX, özel animasyonlar ve kapsamlı görsel çalışma</span>
+                <span class="option-multiplier">× 1.40</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 5: Content Status -->
+          <div class="calc-step" data-step="5">
+            <h3 class="step-title"><span class="step-num">05</span> İçerikler hazır mı?</h3>
+            <div class="step-options content-options">
+              <button class="calc-option" data-value="ready">
+                <span class="option-label">İçeriklerim hazır</span>
+                <span class="option-desc">Metin, görsel ve içerikler ben de var</span>
+              </button>
+              <button class="calc-option" data-value="partial">
+                <span class="option-label">Bir kısmı hazır</span>
+                <span class="option-desc">Bazı içerikler var, bazılarını eklemem gerekebilir</span>
+              </button>
+              <button class="calc-option" data-value="need-help">
+                <span class="option-label">İçerik konusunda desteğe ihtiyacım var</span>
+                <span class="option-desc">İçerik oluşturma sürecinde yardıma ihtiyacım olacak</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step Navigation -->
+          <div class="calc-nav">
+            <button class="btn btn-outline" id="calcPrev" style="visibility:hidden">
+              <span class="arrow">←</span> Önceki
+            </button>
+            <button class="btn btn-primary" id="calcNext" disabled>
+              Sonraki <span class="arrow">→</span>
+            </button>
+          </div>
+
+          <!-- Free Description -->
+          <div class="calc-free-desc reveal">
+            <h4 class="free-desc-title">Aklındaki siteyi kısaca anlat</h4>
+            <div class="free-desc-row">
+              <input type="text" id="freeDescInput" class="free-desc-input" placeholder="Örn: 6 sayfalık modern bir kafe sitesi istiyorum. Menü, galeri, WhatsApp ve Google Maps olsun.">
+              <button class="btn btn-primary btn-sm" id="freeDescBtn">Hesaplamayı Güncelle</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Sticky Summary -->
+        <div class="calc-summary">
+          <div class="summary-card glass-card">
+            <h4 class="summary-title">Tahmini toplam</h4>
+            <div class="summary-price" id="summaryPrice">0 ₺</div>
+            <div class="summary-range" id="summaryRange" style="display:none">
+              <span id="rangeLow">0</span> – <span id="rangeHigh">0</span> ₺
+            </div>
+            <div class="summary-details" id="summaryDetails">
+              <div class="summary-row"><span>Proje:</span><span id="sumProject">—</span></div>
+              <div class="summary-row"><span>Sayfa:</span><span id="sumPages">—</span></div>
+              <div class="summary-row"><span>Tasarım:</span><span id="sumDesign">—</span></div>
+              <div class="summary-row"><span>Özellikler:</span><span id="sumFeatures">0</span></div>
+              <div class="summary-row"><span>İçerik:</span><span id="sumContent">—</span></div>
+            </div>
+            <div class="summary-warning">
+              ⚠️ Bu fiyat yalnızca tahmini bir hesaplamadır. Kesin proje fiyatı değildir.
+            </div>
+            <div class="summary-cta" id="summaryCta" style="display:none">
+              <a href="#" class="btn btn-whatsapp btn-block" id="sendToContact">
+                WhatsApp'tan Konuşalım <span class="arrow">→</span>
+              </a>
+              <button class="btn btn-outline btn-block" id="recalcBtn">Tekrar Hesapla</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Result Screen (hidden initially) -->
+      <div class="calc-result" id="calcResult" style="display:none">
+        <div class="result-card glass-card">
+          <div class="result-header">
+            <span class="section-tag">Hesaplama Tamamlandı</span>
+            <h3 class="result-title">Tahmini Proje Bedeli</h3>
+          </div>
+          <div class="result-price-range" id="resultPriceRange">
+            <span id="resultLow">0</span> – <span id="resultHigh">0</span> ₺
+          </div>
+          <div class="result-summary" id="resultSummary"></div>
+          <div class="result-warning">
+            <strong>⚠️</strong> Bu hesaplama yalnızca yaklaşık bir tahmindir. Kesin proje fiyatı değildir. Projenin kapsamı, tasarım detayları, özel fonksiyonlar ve içerik ihtiyaçlarına göre fiyat değişebilir.
+          </div>
+          <p class="result-note">Projenin tasarımı, içerikleri, özel fonksiyonları, revize sayısı ve teknik ihtiyaçlarına göre gerçek fiyat değişebilir. Kesin fiyat için proje detaylarını incelemem gerekir.</p>
+          <div class="result-actions">
+            <a href="#" class="btn btn-whatsapp btn-lg" id="resultContact">
+              WhatsApp'tan Konuşalım <span class="arrow">→</span>
+            </a>
+            <button class="btn btn-outline btn-lg" id="resultRecalc">Tekrar Hesapla</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section" id="cta">
+    <div class="cta-bg">
+      <div class="gradient-blob cta-blob-1"></div>
+      <div class="gradient-blob cta-blob-2"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content reveal">
+        <h2 class="cta-title">Aklında bir web sitesi fikri mi var?</h2>
+        <p class="cta-desc">Fikrini birlikte gerçek bir web sitesine dönüştürelim.</p>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn btn-primary btn-lg">
+            Proje Başlat <span class="arrow">↗</span>
+          </a>
+          <a href="#demos" class="btn btn-outline btn-lg">
+            Demoları İncele
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">İletişim</span>
+        <h2 class="section-title">Projen hakkında <span class="gradient-text">konuşalım.</span></h2>
+      </div>
+
+      <!-- WhatsApp CTA -->
+      <div class="whatsapp-section">
+        <div class="whatsapp-card glass-card reveal">
+          <div class="whatsapp-icon-wrap">
+            <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor" width="64" height="64">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+          </div>
+          <h3 class="whatsapp-title">WhatsApp ile İletişime Geç</h3>
+          <p class="whatsapp-desc">Projeni WhatsApp üzerinden anlat, hemen yanıtlayayım. Fiyat hesaplama sonucunu otomatik olarak mesaja ekleyeceğim.</p>
+          <a href="https://wa.me/639649516465?text=Merhaba%2C%20newmediatrx%20web%20sitesi%20%C3%BCzerinden%20geliyorum.%20Proje%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="btn btn-whatsapp"
+             id="whatsappDirect">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" style="margin-right:8px">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 1.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            WhatsApp'tan Yaz <span class="arrow">→</span>
+          </a>
+        </div>
+
+        <div class="whatsapp-info reveal">
+          <div class="platform-links">
+            <a href="https://bionluk.com/salmistyn/modern-web-siteleri-hazirlarim-878886" target="_blank" rel="noopener noreferrer" class="platform-card glass-card">
+              <div class="platform-icon">B</div>
+              <div>
+                <span class="platform-name">Bionluk</span>
+                <span class="platform-url">bionluk.com/salmistyn</span>
+              </div>
+              <span class="platform-arrow">↗</span>
+            </a>
+            <a href="https://www.itemsatis.com/site-satis/modern-kisisel-business-web-sitesi-5688833.html" target="_blank" rel="noopener noreferrer" class="platform-card glass-card">
+              <div class="platform-icon">İ</div>
+              <div>
+                <span class="platform-name">İtemSatış</span>
+                <span class="platform-url">itemsatis.com</span>
+              </div>
+              <span class="platform-arrow">↗</span>
+            </a>
+          </div>
+          <div class="response-note">
+            <div class="response-note-icon">💬</div>
+            <div class="response-note-text">
+              <strong>Dönüş süresi:</strong> Tüm kanallardan gelen mesajlara <strong>1-3 iş günü</strong> içinde yanıt veriyorum.
+              <br>
+              <span class="response-note-detail">WhatsApp'tan gelen mesajlara en hızlı şekilde yanıt veriyorum. Bionluk / İtemSatış üzerinden gelenler ilgili platform üzerinden yanıtlanır.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-logo">newmediatrx</span>
+          <p class="footer-tagline">Modern web siteleri • Kişisel markalar • İşletmeler • Özel projeler</p>
+        </div>
+        <div class="footer-links">
+          <a href="#hero">Ana Sayfa</a>
+          <a href="#services">Hizmetler</a>
+          <a href="#demos">Demolar</a>
+          <a href="#process">Süreç</a>
+          <a href="#about">Hakkımda</a>
+          <a href="#contact">İletişim</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 newmediatrx. Tüm hakları saklıdır.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Yukarı çık">↑</button>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/639649516465?text=Merhaba%2C%20newmediatrx%20web%20sitesi%20%C3%BCzerinden%20geliyorum.%20Proje%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     class="whatsapp-float" 
+     id="whatsappFloat"
+     aria-label="WhatsApp ile iletişime geç">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
